@@ -1,0 +1,71 @@
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng</title>
+    <link rel="stylesheet" href="../styles/cart.css">
+</head>
+<body>
+
+    <!-- Giữ nguyên Header chung của bạn -->
+    <header>
+        <nav>
+            <a href="index.html">Trang chủ</a>
+        </nav>
+    </header>
+
+    <!-- Toàn bộ phần CSS mới sẽ chỉ tác động bên trong class cart-page này -->
+    <main class="cart-page">
+        <div class="cart-container">
+            <h1>Giỏ hàng của bạn</h1>
+            
+            <div class="cart-flex">
+                <!-- Bảng danh sách sản phẩm -->
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Sản phẩm</th>
+                            <th>Giá</th>
+                            <th>Số lượng</th>
+                            <th>Tổng</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="p-name">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxSihmMQ2cIGCnSQ1WGpKGk7yJCkPVjC06MA&s" alt="product">
+                                <span>Gạo ST25</span>
+                            </td>
+                            <td>500.000đ</td>
+                            <td><input type="number" value="1" min="1"></td>
+                            <td>500.000đ</td>
+                            <td><button class="remove-btn">&times;</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Hóa đơn tóm tắt -->
+                <aside class="cart-summary">
+                    <h3>Chi tiết thanh toán</h3>
+                    <div class="summary-line">
+                        <span>Tạm tính:</span>
+                        <span>500.000đ</span>
+                    </div>
+                    <div class="summary-line">
+                        <span>Phí ship:</span>
+                        <span>Miễn phí</span>
+                    </div>
+                    <hr>
+                    <div class="summary-line total">
+                        <span>Tổng cộng:</span>
+                        <span class="total-price">500.000đ</span>
+                    </div>
+                    <button class="checkout-btn">Thanh toán ngay</button>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
